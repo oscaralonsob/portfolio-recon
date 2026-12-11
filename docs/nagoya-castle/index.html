@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nagoya Castle keeps, 1930s: isometric reconstruction</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="home" href="../">←</a>
+  <h1>Nagoya Castle keeps, 1930s</h1>
+  <span class="status">Work in progress: test image (grey blockout)</span>
+  <nav>
+    <label><input type="checkbox" id="certainty"> Certainty overlay</label>
+    <a href="sources.html">Sources</a>
+  </nav>
+</header>
+<div id="map"></div>
+<div id="fallback"><p>The interactive viewer could not load. Here is the image:</p><img src="castle.png" alt="Isometric pixel-art blockout of Nagoya Castle's keeps"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="../assets/viewer.js"></script>
+<script>
+  // Image size in pixels: update when the canvas grows (keep 16 x 8 px steps).
+  initViewer({ width: 640, height: 512 });
+</script>
+</body>
+</html>

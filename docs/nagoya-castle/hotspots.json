@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "S3": {
+      "title": "Nagoya City, Wooden keep plan, ch. 4: reconstruction evidence (2023)",
+      "url": "https://www.nagoyajo.city.nagoya.jp/save/tenshu_information/2023/06/14/uploads/493779c55e8dac5c24057e98b30e6dbb.pdf"
+    },
+    "S4": {
+      "title": "Nagoya City, Wooden keep plan, drawings volume, ch. 1, table 1.1.2",
+      "url": "https://www.nagoyajo.city.nagoya.jp/save/tenshu_information/uploads/39d6dd9e0979f80a6a514ad92b3c15ab_1.pdf"
+    }
+  },
+  "hotspots": [
+    {
+      "x": 390, "y": 100,
+      "title": "Main keep (大天守), floor 5",
+      "note": "16.99 × 12.74 m (8 × 6 ken). Eave of roof 5 at 30.14 m above the stone base.",
+      "source": "S4",
+      "certainty": "documented"
+    },
+    {
+      "x": 460, "y": 300,
+      "title": "Main keep stone base",
+      "note": "Test hotspot. Heights still need a source.",
+      "source": "S3",
+      "certainty": "inferred"
+    },
+    {
+      "x": 205, "y": 330,
+      "title": "Small keep (小天守)",
+      "note": "Floor 1: 26.04 × 17.94 m. Position in this test image is a placeholder.",
+      "source": "S4",
+      "certainty": "inferred"
+    },
+    {
+      "x": 300, "y": 310,
+      "title": "Linking wall (橋台)",
+      "note": "18.61 m long, 8.52–8.61 m wide.",
+      "source": "S4",
+      "certainty": "documented"
+    }
+  ]
+}

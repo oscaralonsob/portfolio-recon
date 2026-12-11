@@ -1,0 +1,35 @@
+building,part,measure,value_mm,ken,px,source,certainty,notes
+main_keep,basement,length_NS x width_EW,27612 x 23364,13 x 11,104 x 88,S4,documented,inside the stone base: not drawn
+main_keep,floor_1,length_NS x width_EW,37020 x 32772,17 x 15,140 x 124,S4,documented,912 mm wider each way than 17 x 15 standard ken; px rounded to even
+main_keep,floor_2,length_NS x width_EW,37020 x 32772,17 x 15,140 x 124,S4,documented,same as floor 1
+main_keep,floor_3,length_NS x width_EW,27612 x 23364,13 x 11,104 x 88,S4,documented,
+main_keep,floor_4,length_NS x width_EW,21240 x 16992,10 x 8,80 x 64,S4,documented,
+main_keep,floor_5,length_NS x width_EW,16992 x 12744,8 x 6,64 x 48,S4,documented,
+main_keep,floor_2,level above stone base,3945,,18,S4,documented,height px = mm / 216.8; levels rounded from zero
+main_keep,floor_3,level above stone base,10864,,50,S4,documented,
+main_keep,floor_4,level above stone base,18420,,85,S4,documented,
+main_keep,floor_5,level above stone base,25339,,117,S4,documented,
+main_keep,floor_5,top of floor,29739,,137,S4,documented,
+main_keep,roof_1,eave height,4137,,19,S4,documented,stone base top to outer lower corner of the kayaoi
+main_keep,roof_2,eave height,8207,,38,S4,documented,
+main_keep,roof_3,eave height,16343,,75,S4,documented,
+main_keep,roof_4,eave height,23717,,109,S4,documented,
+main_keep,roof_5,eave height,30144,,139,S4,documented,
+main_keep,roof_1,eave overhang,1912,,8,S4,documented,column centre to kayaoi corner
+main_keep,roof_2,eave overhang,2215,,8,S4,documented,
+main_keep,roof_3,eave overhang,2215,,8,S4,documented,
+main_keep,roof_4,eave overhang,2094,,8,S4,documented,
+main_keep,roof_5,eave overhang,1881,,8,S4,documented,
+main_keep,ridge,height above stone base,36082,,166,,inferred,not in table 1.1.2: needs a source
+main_keep,stone_base,height,11890 (bailey) / 19567 (moat NW),,55 / 90,,inferred,not in table 1.1.2: needs a source
+small_keep,basement,length_EW x width_NS,17757 x 9865,9 x 5,,S4,documented,1 ken = 1973 mm; inside the stone base
+small_keep,floor_1,length_EW x width_NS,26041 x 17937,13 x 9,98 x 68,S4,documented,uneven bays
+small_keep,floor_2,length_EW x width_NS,17757 x 9865,9 x 5,66 x 38,S4,documented,
+small_keep,floor_2,level above stone base,6828,,31,S4,documented,
+small_keep,floor_2,top of floor,11228,,52,S4,documented,
+small_keep,roof_1,eave height,4751,,22,S4,documented,
+small_keep,roof_2,eave height,11318,,52,S4,documented,
+small_keep,roof_1,eave overhang,1639,,6,S4,documented,
+small_keep,roof_2,eave overhang,1760,,6,S4,documented,
+linking_wall,platform,length,18612,,70,S4,documented,post centres main keep side to small keep side
+linking_wall,platform,width,8523 (main keep end) / 8607 (small keep end),,32,S4,documented,east earthen wall to west sword wall post centres

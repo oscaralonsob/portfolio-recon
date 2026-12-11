@@ -1,0 +1,8 @@
+# Study copies of third-party material, translations and personal notes: never published
+private/
+
+# System and editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
