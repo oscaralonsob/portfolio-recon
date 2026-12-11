@@ -218,8 +218,9 @@ About 100 hours in tasks of 1–3 hours, so every weekly session starts with a c
 **A. Setup and research (December–January, ≈14 h)**
 
 - [x] Read sources 1–3 and start the source log (3 h · by 6 Dec)
-- [ ] Put the portfolio online from **portfolio.zip** (single-repo layout, test viewer and drawing references, built by Claude 7 Dec): create one empty repo (working name, renamable later), push with git (never the website upload, which ignores `.gitignore`), check `git status` shows nothing from `private/`, turn on Pages (`main`, `/docs`), check the home page and the Nagoya viewer (zoom, hotspots), back up `private/` (1 h · by 13 Dec)
-- [ ] Pick 6–10 reference photos (east, south and west faces) and note their numbers (2 h · by 13 Dec)
+- [x] Put the portfolio online from **portfolio.zip** (single-repo layout, test viewer and drawing references, built by Claude 7 Dec): create one empty repo ([oscaralonsob/portfolio-recon](https://github.com/oscaralonsob/portfolio-recon), created 11 Dec), push with git (never the website upload, which ignores `.gitignore`), check `git status` shows nothing from `private/`, turn on Pages (`main`, `/docs`), check the home page and the Nagoya viewer (zoom, hotspots), back up `private/` (1 h · by 13 Dec) · **Done 11 Dec:** live at https://oscaralonsob.github.io/portfolio-recon/, nothing from `private/` on GitHub
+- [x] Pick 6–10 reference photos (east, south and west faces) and note their numbers (2 h · by 13 Dec) · **Done 11 Dec, changed:** the 11 references in `private/nagoya-castle/references/` (south, west and north elevation drawings, plan, sections, gable detail, 3 photos from the 1940s) are enough to start. Look up more photos only when a detail needs one; recheck the Digital Museum after its Feb 2027 launch
+- [ ] Back up `private/` (Drive, Dropbox or a disk): split out of the task above (by 13 Dec)
 - [ ] Complete the Key dimensions table (small keep floor 1: done) and add a gable inventory per face (roof, type, position, width in bays) counted from the photos (3 h · by 20 Dec)
 - [ ] Confirm or change the technical decisions above (1 h · by 27 Dec)
 - [ ] Set up the Aseprite file: canvas, layers, the blockout PNG imported as a guide layer, a 16 × 8 px grid (one ken step) (1 h · by 3 Jan)
@@ -331,6 +332,10 @@ One row per source you actually use.
 | 2026-12-02 | Task A1 done: read sources 1–3 (city overview, Honmaru Palace page, wooden-keep plan ch. 4 via the English notes)                         | 2     | Task A2: pick reference photos, east and south faces first (by 13 Dec) |
 | 2026-12-02 | Checked table 1.1.2 (drawings volume) against the key dimensions: all matched. Added small keep floor 1, floor heights and eave overhangs | 0.5   | Task A2: pick reference photos, east and south faces first (by 13 Dec) |
 | 2026-12-03 | Translated table 1.1.2 by hand (Japanese practice) and checked it against Claude's translation                                            | 1     | Task A2: pick reference photos, east and south faces first (by 13 Dec) |
+| 2026-12-05 | Checked the Nagoya Castle Digital Museum (catalogue only until Feb 2027; shachi images in the pickup gallery). Confirmed the web viewer (Leaflet) and hosting (GitHub Pages) decisions | ? | Task A2: put the portfolio online; then A3, reference photos (both by 13 Dec) |
+| 2026-12-07 | Built the portfolio folder (site, test viewer, research CSVs) and extracted 11 drawing and photo references from the ch. 4 PDF into `private/` | ? | Task A2: put the portfolio online; then A3, reference photos (both by 13 Dec) |
+| 2026-12-10 | Moved tasks, log and notes from the Claude working doc into this file, now the source of truth | ? | Task A2: put the portfolio online; then A3, reference photos (both by 13 Dec) |
+| 2026-12-11 | With Claude: reviewed the project status, fixed outdated notes, linked this folder to GitHub. Site confirmed live. Decided the drawing references are enough for now (task A3 closed) | ? | Back up `private/`; then the key dimensions and a gable inventory per face, from the elevation drawings (by 20 Dec) |
 |            |                                                                                                                                           |       |                                                                        |
 
 ## Questions and blockers

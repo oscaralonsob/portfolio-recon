@@ -2,7 +2,8 @@
 
 Castles and cities that no longer exist, redrawn from measured drawings, old photographs and historical maps. Every part links to its source and is tagged as **documented**, **inferred** or **invented**.
 
-**Site:** `https://<your-user>.github.io/<repo-name>/` (once GitHub Pages is on)
+**Site:** https://oscaralonsob.github.io/portfolio-recon/ (once GitHub Pages is on)  
+**Repo:** https://github.com/oscaralonsob/portfolio-recon
 
 ## Projects
 
