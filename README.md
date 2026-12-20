@@ -20,7 +20,7 @@ docs/                    the whole website (GitHub Pages serves this folder)
   assets/                shared CSS and viewer script
   nagoya-castle/         viewer, castle.png, certainty.png, hotspots.json, sources.html
 projects/
-  nagoya-castle/         NOTES.md (tasks, work log, notes), research/ (dimensions, references, gables, source log), art/
+  nagoya-castle/         NOTES.md (tasks, work log, notes), GLOSSARY.md, research/ (dimensions, references, gables, source log), art/
 private/                 study copies, references, translations, notes: NOT published (.gitignore)
 ```
 

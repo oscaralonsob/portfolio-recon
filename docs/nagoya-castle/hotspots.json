@@ -20,9 +20,9 @@
     {
       "x": 460, "y": 300,
       "title": "Main keep stone base",
-      "note": "Test hotspot. Heights still need a source.",
-      "source": "S3",
-      "certainty": "inferred"
+      "note": "12.5 m high on the bailey side, 20.5 m on the moat side (scaled from the city's elevations).",
+      "source": "S4",
+      "certainty": "documented"
     },
     {
       "x": 205, "y": 330,

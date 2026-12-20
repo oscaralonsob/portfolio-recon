@@ -1,35 +1,61 @@
-building,part,measure,value_mm,ken,px,source,certainty,notes
-main_keep,basement,length_NS x width_EW,27612 x 23364,13 x 11,104 x 88,S4,documented,inside the stone base: not drawn
-main_keep,floor_1,length_NS x width_EW,37020 x 32772,17 x 15,140 x 124,S4,documented,912 mm wider each way than 17 x 15 standard ken; px rounded to even
-main_keep,floor_2,length_NS x width_EW,37020 x 32772,17 x 15,140 x 124,S4,documented,same as floor 1
-main_keep,floor_3,length_NS x width_EW,27612 x 23364,13 x 11,104 x 88,S4,documented,
-main_keep,floor_4,length_NS x width_EW,21240 x 16992,10 x 8,80 x 64,S4,documented,
-main_keep,floor_5,length_NS x width_EW,16992 x 12744,8 x 6,64 x 48,S4,documented,
-main_keep,floor_2,level above stone base,3945,,18,S4,documented,height px = mm / 216.8; levels rounded from zero
-main_keep,floor_3,level above stone base,10864,,50,S4,documented,
-main_keep,floor_4,level above stone base,18420,,85,S4,documented,
-main_keep,floor_5,level above stone base,25339,,117,S4,documented,
-main_keep,floor_5,top of floor,29739,,137,S4,documented,
-main_keep,roof_1,eave height,4137,,19,S4,documented,stone base top to outer lower corner of the kayaoi
-main_keep,roof_2,eave height,8207,,38,S4,documented,
-main_keep,roof_3,eave height,16343,,75,S4,documented,
-main_keep,roof_4,eave height,23717,,109,S4,documented,
-main_keep,roof_5,eave height,30144,,139,S4,documented,
-main_keep,roof_1,eave overhang,1912,,8,S4,documented,column centre to kayaoi corner
-main_keep,roof_2,eave overhang,2215,,8,S4,documented,
-main_keep,roof_3,eave overhang,2215,,8,S4,documented,
-main_keep,roof_4,eave overhang,2094,,8,S4,documented,
-main_keep,roof_5,eave overhang,1881,,8,S4,documented,
-main_keep,ridge,height above stone base,36082,,166,,inferred,not in table 1.1.2: needs a source
-main_keep,stone_base,height,11890 (bailey) / 19567 (moat NW),,55 / 90,,inferred,not in table 1.1.2: needs a source
-small_keep,basement,length_EW x width_NS,17757 x 9865,9 x 5,,S4,documented,1 ken = 1973 mm; inside the stone base
-small_keep,floor_1,length_EW x width_NS,26041 x 17937,13 x 9,98 x 68,S4,documented,uneven bays
-small_keep,floor_2,length_EW x width_NS,17757 x 9865,9 x 5,66 x 38,S4,documented,
-small_keep,floor_2,level above stone base,6828,,31,S4,documented,
-small_keep,floor_2,top of floor,11228,,52,S4,documented,
-small_keep,roof_1,eave height,4751,,22,S4,documented,
-small_keep,roof_2,eave height,11318,,52,S4,documented,
-small_keep,roof_1,eave overhang,1639,,6,S4,documented,
-small_keep,roof_2,eave overhang,1760,,6,S4,documented,
-linking_wall,platform,length,18612,,70,S4,documented,post centres main keep side to small keep side
-linking_wall,platform,width,8523 (main keep end) / 8607 (small keep end),,32,S4,documented,east earthen wall to west sword wall post centres
+building,part,measure,value_mm,above_ground_mm,ken,px,above_ground_px,source,certainty,notes
+main_keep,basement,length_NS x width_EW,27612 x 23364,,13 x 11,104 x 88,,S4,documented,inside the stone base: not drawn
+main_keep,floor_1,length_NS x width_EW,37020 x 32772,,17 x 15,140 x 124,,S4,documented,912 mm wider each way than 17 x 15 standard ken; px rounded to even
+main_keep,floor_2,length_NS x width_EW,37020 x 32772,,17 x 15,140 x 124,,S4,documented,same as floor 1
+main_keep,floor_3,length_NS x width_EW,27612 x 23364,,13 x 11,104 x 88,,S4,documented,
+main_keep,floor_4,length_NS x width_EW,21240 x 16992,,10 x 8,80 x 64,,S4,documented,
+main_keep,floor_5,length_NS x width_EW,16992 x 12744,,8 x 6,64 x 48,,S4,documented,
+main_keep,floor_1,floor level,0,12300,,0,57,S4 fig. 1.3.27,documented,the reference for value_mm (= top of the stone base); bailey ground is 12.3 m below (scaled ±0.2 m)
+main_keep,floor_2,floor level,3945,16245,,18,75,S4,documented,height px = mm / 216.8; levels rounded from zero
+main_keep,floor_3,floor level,10864,23164,,50,107,S4,documented,
+main_keep,floor_4,floor level,18420,30720,,85,142,S4,documented,
+main_keep,floor_5,floor level,25339,37639,,117,174,S4,documented,
+main_keep,floor_5,top of floor,29739,42039,,137,194,S4,documented,
+main_keep,roof_1,eave lower edge at the corners,4137,16437,,19,76,S4,documented,"table 1.1.2 eave height: floor 1 to the outer lower corner of the eave board (kayaoi), which on the elevations sits at the building's corners. The decorative upturned tip rises ≈ 0.9 m higher (not a measured row)"
+main_keep,roof_2,eave lower edge at the corners,8207,20507,,38,95,S4,documented,"table 1.1.2 eave height: floor 1 to the outer lower corner of the eave board (kayaoi), which on the elevations sits at the building's corners. The decorative upturned tip rises ≈ 0.9 m higher (not a measured row)"
+main_keep,roof_3,eave lower edge at the corners,16343,28643,,75,132,S4,documented,"table 1.1.2 eave height: floor 1 to the outer lower corner of the eave board (kayaoi), which on the elevations sits at the building's corners. The decorative upturned tip rises ≈ 0.9 m higher (not a measured row)"
+main_keep,roof_4,eave lower edge at the corners,23717,36017,,109,166,S4,documented,"table 1.1.2 eave height: floor 1 to the outer lower corner of the eave board (kayaoi), which on the elevations sits at the building's corners. The decorative upturned tip rises ≈ 0.9 m higher (not a measured row)"
+main_keep,roof_5,eave lower edge at the corners,30144,42444,,139,196,S4,documented,"table 1.1.2 eave height: floor 1 to the outer lower corner of the eave board (kayaoi), which on the elevations sits at the building's corners. The decorative upturned tip rises ≈ 0.9 m higher (not a measured row)"
+main_keep,roof_1,eave overhang,1912,,,8,,S4,documented,column centre to kayaoi corner
+main_keep,roof_2,eave overhang,2215,,,8,,S4,documented,
+main_keep,roof_3,eave overhang,2215,,,8,,S4,documented,
+main_keep,roof_4,eave overhang,2094,,,8,,S4,documented,
+main_keep,roof_5,eave overhang,1881,,,8,,S4,documented,
+main_keep,ridge,ridge line,34414,46714,,159,215,S4 fig. 1.3.8,documented,棟高 (ridge line): section dimension line 25339 + 9075
+main_keep,ridge,top of ridge (maximum height),35782,48082,,165,222,S4 fig. 1.3.8,documented,最高高さ: section dimension line; the shachi rise above it
+main_keep,shachi,top,38000,50300,,175,232,S4 figs. 1.3.10-13,documented,scaled from the east/west elevations (±0.2 m); about 2.4 m tall; centred on bay lines 5 and 12 of the east face
+main_keep,roof_1,eave lower edge at mid-face,3100,15400,,14,71,S4 figs. 1.3.10-13,documented,scaled (±0.2 m): eaves sag in the middle; at the corners they rise to the eave height above
+main_keep,roof_1,"top, at the wall above",4600,16900,,21,78,S4 figs. 1.3.10-13,documented,scaled (±0.3 m)
+main_keep,roof_2,eave lower edge at mid-face,7300,19600,,34,90,S4 figs. 1.3.10-13,documented,scaled (±0.2 m): eaves sag in the middle; at the corners they rise to the eave height above
+main_keep,roof_2,"top, at the wall above",11200,23500,,52,108,S4 figs. 1.3.10-13,documented,scaled (±0.3 m)
+main_keep,roof_3,eave lower edge at mid-face,15300,27600,,71,127,S4 figs. 1.3.10-13,documented,scaled (±0.2 m): eaves sag in the middle; at the corners they rise to the eave height above
+main_keep,roof_3,"top, at the wall above",18600,30900,,86,143,S4 figs. 1.3.10-13,documented,scaled (±0.3 m)
+main_keep,roof_4,eave lower edge at mid-face,22800,35100,,105,162,S4 figs. 1.3.10-13,documented,scaled (±0.2 m): eaves sag in the middle; at the corners they rise to the eave height above
+main_keep,roof_4,"top, at the wall above",26200,38500,,121,178,S4 figs. 1.3.10-13,documented,scaled (±0.3 m)
+main_keep,roof_5,eave lower edge at mid-face,29100,41400,,134,191,S4 figs. 1.3.10-13,documented,scaled (±0.2 m): eaves sag in the middle; at the corners they rise to the eave height above
+main_keep,stone_base,"height, bailey side (E; S east end)",12500,12500,,58,58,S4 figs. 1.3.10-13,documented,"scaled from the drawn ground line (±0.2 m); replaces the unsourced 11890; the combined elevation (fig. 1.3.27) puts this floor 1 at 12.3 m above bailey ground, which the above-ground column uses: the ground slopes slightly"
+main_keep,stone_base,"height, moat side (N and W)",20500,-8200 to 12300,,95,,S4 figs. 1.3.10-13,documented,scaled (±0.2 m); replaces the unsourced 19567. South face slopes from 12.4 m (east end) to about 20 m (west end); from bailey ground: the moat floor is 8.2 m below it (the only negative level)
+small_keep,basement,length_EW x width_NS,17757 x 9865,,9 x 5,,,S4,documented,1 ken = 1973 mm; inside the stone base
+small_keep,floor_1,length_EW x width_NS,26041 x 17937,,13 x 9,98 x 68,,S4,documented,uneven bays
+small_keep,floor_2,length_EW x width_NS,17757 x 9865,,9 x 5,66 x 38,,S4,documented,
+small_keep,floor_2,floor level,6828,15088,,31,70,S4,documented,
+small_keep,floor_2,top of floor,11228,19488,,52,90,S4,documented,
+small_keep,roof_1,eave lower edge at the corners,4751,13011,,22,60,S4,documented,"table 1.1.2 eave height: floor 1 to the outer lower corner of the eave board (kayaoi), which on the elevations sits at the building's corners. The decorative upturned tip rises ≈ 0.8–1.0 m higher (not a measured row)"
+small_keep,roof_2,eave lower edge at the corners,11318,19578,,52,90,S4,documented,"table 1.1.2 eave height: floor 1 to the outer lower corner of the eave board (kayaoi), which on the elevations sits at the building's corners. The decorative upturned tip rises ≈ 0.8–1.0 m higher (not a measured row)"
+both_keeps,roof_corners,upturned tip above the eave corner,900,,,4,,S4 figs. 1.3.10-13 and 1.3.20-23,documented,"same on every roof of both keeps (scaled 0.8–1.0 m): the decorative curl rises this much above ""eave lower edge at the corners"". Add it to that row rather than repeating it per roof (agreed 20 Dec, not on the printed worksheets)"
+small_keep,roof_1,eave overhang,1639,,,6,,S4,documented,
+small_keep,roof_2,eave overhang,1760,,,6,,S4,documented,
+small_keep,floor_1,level (from main keep floor 1),-4040,8260,,-19,38,S4 fig. 1.3.27,documented,scaled (±0.1 m): the small keep stands about 4 m lower; its floor 1 is almost level with the main keep's basement
+small_keep,ridge,top of ridge (maximum height),15970,24230,,74,112,S4 figs. 1.3.20-23,documented,scaled from the level mark (±0.1 m)
+small_keep,shachi,top,17200,25460,,79,117,S4 figs. 1.3.20-23,documented,scaled (±0.2 m); on bay lines 2 and 11 of the south face
+small_keep,stone_base,"height, bailey side (S and E)",8200,8200,,38,38,S4 figs. 1.3.20-23,documented,"scaled (±0.2 m); bailey ground = main keep floor 1 − 12.3 m; the combined elevation (fig. 1.3.27) puts this floor 1 at 8.26 m above bailey ground, which the above-ground column uses: the ground slopes slightly"
+small_keep,roof_1,eave lower edge at mid-face,4000,12260,,18,57,S4 figs. 1.3.20-23,documented,scaled (±0.2 m): eaves sag in the middle; at the corners they rise to the eave height above
+small_keep,roof_1,"top, at the wall above",7200,15460,,33,71,S4 figs. 1.3.20-23,documented,scaled (±0.3 m)
+small_keep,roof_2,eave lower edge at mid-face,10600,18860,,49,87,S4 figs. 1.3.20-23,documented,scaled (±0.2 m): eaves sag in the middle; at the corners they rise to the eave height above
+linking_wall,platform,length,18612,,,70,,S4,documented,post centres main keep side to small keep side
+linking_wall,platform,width,8523 (main keep end) / 8607 (small keep end),,,32,,S4,documented,east earthen wall to west sword wall post centres
+linking_wall,platform,top (from main keep floor 1),-5400,6900,,-25,32,S4 fig. 1.3.27,documented,scaled (±0.2 m)
+linking_wall,earthen_wall,coping top (from main keep floor 1),-2200,10100,,-10,47,S4 fig. 1.3.27,documented,scaled (±0.2 m); wall about 3.2 m tall on the platform
+site,bailey_ground,level (from main keep floor 1),-12300,0,,-57,0,S4 fig. 1.3.27,documented,scaled (±0.2 m); matches both keeps' bailey-side stone bases
+small_keep,position,centre (from main keep centre),49100 S / 12900 E,,,185 / 49 (along grid axes),,S4 fig. 1.3.25,documented,scaled from the 1:300 plan (±0.3 m); px along each isometric axis at 3.77 px/m. Its east wall sticks out ~9.4 m further east than the main keep's
+linking_wall,position,centreline (from main keep centre),5200 E,,,20 (along the E-W axis),,S4 fig. 1.3.25,documented,scaled (±0.3 m); outer width about 9.7 m; runs north–south between the keeps; sword wall (剣塀) on the west side
