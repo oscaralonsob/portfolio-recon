@@ -39,7 +39,7 @@ Paired chidori gables side by side may be called 比翼千鳥破風 (hiyoku chid
 | Term | Japanese | Meaning |
 | --- | --- | --- |
 | Bay | 間 (ma) | The space between two posts in a wall; the keep's unit of width. Usually one window or window pair per bay, so you count bays by counting windows |
-| Ken | 間 (ken) | The length of one bay: 2,124 mm on the main keep (7 shaku), 1,973 mm on the small keep (6.5 shaku). Pixel scale: 1 ken = 8 px |
+| Ken | 間 (ken) | The length of one bay: 2,124 mm on the main keep (7 shaku), 1,973 mm on the small keep (6.5 shaku). |
 | Shaku | 尺 | Traditional foot, about 303 mm |
 
 ## Drawings and structures

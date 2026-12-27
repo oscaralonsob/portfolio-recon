@@ -37,7 +37,7 @@ function initViewer(opts) {
     });
   }
 
-  // Hotspots use image pixel coordinates (x from the left, y from the top), as Aseprite shows them.
+  // Hotspots use image pixel coordinates (x from the left, y from the top) of the exported PNG.
   fetch(hotspotsUrl)
     .then(function (r) { return r.json(); })
     .then(function (data) {

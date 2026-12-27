@@ -9,7 +9,7 @@ Castles and cities that no longer exist, redrawn from measured drawings, old pho
 
 | Project | Status | Page | Research |
 | --- | --- | --- | --- |
-| Nagoya Castle keeps, 1930s (isometric pixel art) | In progress | `docs/nagoya-castle/` | `projects/nagoya-castle/` |
+| Nagoya Castle keeps, 1930s (isometric, ink and flat colour) | In progress | `docs/nagoya-castle/` | `projects/nagoya-castle/` |
 | A historical map (Barcelona or Nagoya) | 2027–2028 | | |
 
 ## Structure
@@ -29,8 +29,8 @@ private/                 study copies, references, translations, notes: NOT publ
 ## Method (Nagoya)
 
 - Dimensions come from the city's measured tables (`projects/nagoya-castle/research/dimensions.csv`), never from photos.
-- 1 ken of the main keep (2,124 mm) = 8 px per isometric grid step; heights ≈ 4.6 px per metre (mm ÷ 216.8), measured from the top of the stone base.
-- 2:1 pixel isometric, seen from the southeast.
+- Sizes in metres. Positions from the centre of the main keep, heights from the bailey ground.
+- Isometric, seen from the southeast, light from the south-west. A small script generates a grey mannequin from the dimensions; the final drawing is done by hand over it in Inkscape (ink and flat colour).
 
 ## View it locally
 

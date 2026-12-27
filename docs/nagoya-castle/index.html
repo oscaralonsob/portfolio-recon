@@ -18,12 +18,12 @@
   </nav>
 </header>
 <div id="map"></div>
-<div id="fallback"><p>The interactive viewer could not load. Here is the image:</p><img src="castle.png" alt="Isometric pixel-art blockout of Nagoya Castle's keeps"></div>
+<div id="fallback"><p>The interactive viewer could not load. Here is the image:</p><img src="castle.png" alt="Grey test blockout of Nagoya Castle's keeps"></div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="../assets/viewer.js"></script>
 <script>
-  // Image size in pixels: update when the canvas grows (keep 16 x 8 px steps).
+  // Size of the exported PNG in pixels: update it with each new export.
   initViewer({ width: 640, height: 512 });
 </script>
 </body>
